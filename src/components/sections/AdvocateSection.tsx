@@ -1,124 +1,64 @@
 'use client'
 import Link from 'next/link'
-import { Users, ArrowRight, Star, Briefcase, GraduationCap, Phone, Mail } from 'lucide-react'
+import { ArrowRight, Star } from 'lucide-react'
 
 const advocates = [
   {
-    id: 1,
     name: "Adv. Priya Sharma",
-    role: "Senior Advocate - Family Law",
-    experience: "15+ Years",
-    cases: "500+",
+    role: "Family Law Expert",
     rating: 4.9,
-    specialization: ["Family Law", "Divorce Cases"],
-    phone: "+91 98765 43210",
-    email: "priya@kklegal.com",
+    cases: "500+",
     description: "Expert in family law with 15+ years of experience."
   },
   {
-    id: 2,
     name: "Adv. Rajesh Kumar",
-    role: "Senior Advocate - Criminal Law",
-    experience: "12+ Years",
-    cases: "400+",
+    role: "Criminal Law Expert",
     rating: 4.8,
-    specialization: ["Criminal Law", "Bail Applications"],
-    phone: "+91 98765 43211",
-    email: "rajesh@kklegal.com",
-    description: "Specialized in criminal defense with 400+ successful cases."
+    cases: "400+",
+    description: "Specialized in criminal defense."
   },
   {
-    id: 3,
     name: "Adv. Neha Gupta",
     role: "Corporate Lawyer",
-    experience: "10+ Years",
-    cases: "300+",
     rating: 4.9,
-    specialization: ["Corporate Law", "Contracts"],
-    phone: "+91 98765 43212",
-    email: "neha@kklegal.com",
-    description: "Corporate law expert for businesses and contracts."
+    cases: "300+",
+    description: "Corporate law expert for businesses."
   }
 ]
 
 export default function AdvocateSection() {
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20 bg-white">
       <div className="container mx-auto px-4">
-        {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 bg-indigo-100 px-4 py-2 rounded-full mb-4">
-            <Users className="h-4 w-4 text-indigo-600" />
-            <span className="text-sm font-semibold text-indigo-600">Our Legal Experts</span>
-          </div>
-          <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            Meet Our Advocates
-          </h2>
-          <p className="text-xl text-gray-600">
-            Experienced legal professionals ready to help you
-          </p>
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold text-gray-900 mb-2">Our Advocates</h2>
+          <p className="text-gray-600">Meet our experienced legal team</p>
         </div>
 
-        {/* Advocates Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-          {advocates.map((advocate) => (
-            <div key={advocate.id} className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all p-6">
-              {/* Avatar */}
-              <div className="w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mb-4">
+        <div className="grid md:grid-cols-3 gap-6">
+          {advocates.map((advocate, i) => (
+            <div key={i} className="border border-gray-200 rounded-lg p-6 text-center">
+              <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center text-gray-800 text-xl font-bold mx-auto mb-4">
                 {advocate.name.charAt(0)}
               </div>
-              
-              {/* Info */}
-              <h3 className="text-xl font-bold text-gray-900 mb-1">{advocate.name}</h3>
-              <p className="text-indigo-600 font-semibold text-sm mb-3">{advocate.role}</p>
-              
-              {/* Rating */}
-              <div className="flex items-center gap-2 mb-3">
+              <h3 className="font-semibold text-gray-900">{advocate.name}</h3>
+              <p className="text-sm text-gray-600 mb-2">{advocate.role}</p>
+              <div className="flex justify-center items-center gap-2 text-sm text-gray-600 mb-3">
                 <div className="flex items-center">
-                  <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  <span className="text-sm font-semibold ml-1">{advocate.rating}</span>
+                  <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" />
+                  <span className="ml-1">{advocate.rating}</span>
                 </div>
-                <span className="text-gray-300">|</span>
-                <span className="text-sm text-gray-600">{advocate.experience}</span>
-                <span className="text-gray-300">|</span>
-                <span className="text-sm text-gray-600">{advocate.cases} cases</span>
+                <span>•</span>
+                <span>{advocate.cases} cases</span>
               </div>
-              
-              {/* Description */}
-              <p className="text-gray-600 text-sm mb-4">{advocate.description}</p>
-              
-              {/* Specializations */}
-              <div className="flex flex-wrap gap-2 mb-4">
-                {advocate.specialization.map((spec, idx) => (
-                  <span key={idx} className="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded-full">
-                    {spec}
-                  </span>
-                ))}
-              </div>
-              
-              {/* Contact Buttons */}
-              <div className="flex gap-2">
-                <a href={`tel:${advocate.phone}`} className="flex-1 bg-indigo-600 text-white text-center px-3 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition flex items-center justify-center gap-1">
-                  <Phone className="h-3 w-3" />
-                  Call
-                </a>
-                <a href={`mailto:${advocate.email}`} className="flex-1 border border-indigo-600 text-indigo-600 text-center px-3 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition flex items-center justify-center gap-1">
-                  <Mail className="h-3 w-3" />
-                  Email
-                </a>
-              </div>
+              <p className="text-sm text-gray-600">{advocate.description}</p>
             </div>
           ))}
         </div>
 
-        {/* View All Button */}
-        <div className="text-center">
-          <Link
-            href="/advocates"
-            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition"
-          >
-            View All Advocates
-            <ArrowRight className="h-4 w-4" />
+        <div className="text-center mt-8">
+          <Link href="/advocates" className="text-gray-700 hover:text-gray-900 font-medium">
+            View All →
           </Link>
         </div>
       </div>
