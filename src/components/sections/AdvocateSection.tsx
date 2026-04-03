@@ -52,79 +52,84 @@ const advocates = [
 
 export default function AdvocateSection() {
   return (
-    <section className="py-24 bg-gradient-to-b from-white to-gray-50">
+    <section className="py-20 bg-white">
       <div className="container mx-auto px-4">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 bg-indigo-50 px-4 py-2 rounded-full mb-4">
-            <Users className="h-4 w-4 text-indigo-600" />
-            <span className="text-sm font-medium text-indigo-600">Our Legal Team</span>
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="inline-flex items-center gap-2 bg-gray-100 px-4 py-1.5 rounded-full mb-4">
+            <Users className="h-4 w-4 text-gray-600" />
+            <span className="text-sm font-medium text-gray-600">Our Legal Team</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl font-semibold text-gray-900 mb-4">
             Meet Our Expert Advocates
           </h2>
           <p className="text-lg text-gray-600">
-            Work with India's most experienced legal professionals who are committed to your success
+            Experienced legal professionals committed to delivering justice and results
           </p>
         </div>
 
         {/* Advocates Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {advocates.map((advocate) => (
             <div 
               key={advocate.id} 
-              className="group bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100"
+              className="bg-white border border-gray-200 rounded-2xl overflow-hidden hover:border-gray-300 transition-all duration-300"
             >
-              {/* Card Content */}
               <div className="p-8">
-                {/* Header with Avatar and Badge */}
+                {/* Avatar & Info */}
                 <div className="flex items-start justify-between mb-6">
                   <div className="flex items-center gap-4">
-                    <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-xl flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                    <div className="w-14 h-14 bg-gray-900 text-white rounded-xl flex items-center justify-center text-2xl font-semibold">
                       {advocate.name.charAt(0)}
                     </div>
                     <div>
-                      <h3 className="text-xl font-bold text-gray-900">{advocate.name}</h3>
-                      <p className="text-indigo-600 font-medium text-sm">{advocate.title}</p>
+                      <h3 className="text-xl font-semibold text-gray-900">{advocate.name}</h3>
+                      <p className="text-gray-600 text-sm">{advocate.title}</p>
                       <p className="text-gray-500 text-sm">{advocate.role}</p>
                     </div>
                   </div>
-                  <div className="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-lg">
-                    <Star className="h-3.5 w-3.5 fill-yellow-400 text-yellow-400" />
-                    <span className="text-sm font-bold text-gray-900">{advocate.rating}</span>
+
+                  <div className="flex items-center gap-1 bg-green-50 px-3 py-1 rounded-lg">
+                    <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
+                    <span className="text-sm font-semibold text-gray-900">{advocate.rating}</span>
                   </div>
                 </div>
 
                 {/* Description */}
-                <p className="text-gray-600 text-sm leading-relaxed mb-6">
+                <p className="text-gray-600 text-[15px] leading-relaxed mb-8">
                   {advocate.description}
                 </p>
 
-                {/* Stats Grid */}
-                <div className="grid grid-cols-3 gap-3 mb-6">
-                  <div className="text-center p-2 bg-gray-50 rounded-lg">
-                    <Briefcase className="h-4 w-4 text-indigo-500 mx-auto mb-1" />
+                {/* Stats */}
+                <div className="grid grid-cols-3 gap-4 mb-8">
+                  <div className="text-center">
+                    <Briefcase className="h-5 w-5 text-gray-400 mx-auto mb-1" />
                     <p className="text-xs text-gray-500">Experience</p>
-                    <p className="text-sm font-semibold text-gray-900">{advocate.experience}</p>
+                    <p className="text-sm font-medium text-gray-900">{advocate.experience}</p>
                   </div>
-                  <div className="text-center p-2 bg-gray-50 rounded-lg">
-                    <Award className="h-4 w-4 text-indigo-500 mx-auto mb-1" />
-                    <p className="text-xs text-gray-500">Cases Won</p>
-                    <p className="text-sm font-semibold text-gray-900">{advocate.cases}</p>
+                  <div className="text-center">
+                    <Award className="h-5 w-5 text-gray-400 mx-auto mb-1" />
+                    <p className="text-xs text-gray-500">Cases</p>
+                    <p className="text-sm font-medium text-gray-900">{advocate.cases}</p>
                   </div>
-                  <div className="text-center p-2 bg-gray-50 rounded-lg">
-                    <Calendar className="h-4 w-4 text-indigo-500 mx-auto mb-1" />
-                    <p className="text-xs text-gray-500">Available</p>
-                    <p className="text-sm font-semibold text-gray-900">24/7</p>
+                  <div className="text-center">
+                    <Calendar className="h-5 w-5 text-gray-400 mx-auto mb-1" />
+                    <p className="text-xs text-gray-500">Availability</p>
+                    <p className="text-sm font-medium text-gray-900">24/7</p>
                   </div>
                 </div>
 
                 {/* Specializations */}
-                <div className="mb-6">
-                  <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">Specializations</p>
+                <div className="mb-8">
+                  <p className="text-xs uppercase tracking-widest text-gray-500 font-medium mb-3">
+                    Specializations
+                  </p>
                   <div className="flex flex-wrap gap-2">
                     {advocate.specialization.map((spec, idx) => (
-                      <span key={idx} className="bg-indigo-50 text-indigo-700 text-xs px-3 py-1 rounded-full font-medium">
+                      <span 
+                        key={idx} 
+                        className="bg-gray-100 text-gray-700 text-xs px-4 py-1.5 rounded-full"
+                      >
                         {spec}
                       </span>
                     ))}
@@ -132,29 +137,23 @@ export default function AdvocateSection() {
                 </div>
 
                 {/* Education & Achievement */}
-                <div className="mb-6 space-y-2">
-                  <div className="flex items-start gap-2">
-                    <div className="w-1 h-1 bg-indigo-400 rounded-full mt-2"></div>
-                    <p className="text-xs text-gray-600">{advocate.education}</p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <div className="w-1 h-1 bg-indigo-400 rounded-full mt-2"></div>
-                    <p className="text-xs text-indigo-600 font-medium">{advocate.achievements}</p>
-                  </div>
+                <div className="space-y-2 text-sm mb-8">
+                  <p className="text-gray-600">{advocate.education}</p>
+                  <p className="text-gray-700 font-medium">{advocate.achievements}</p>
                 </div>
 
                 {/* Contact Buttons */}
-                <div className="flex gap-3 pt-2 border-t border-gray-100">
+                <div className="flex gap-3">
                   <a 
                     href={`tel:${advocate.phone}`} 
-                    className="flex-1 bg-gray-900 text-white text-center px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-gray-800 transition flex items-center justify-center gap-2"
+                    className="flex-1 bg-gray-900 hover:bg-black text-white text-center py-3 rounded-xl text-sm font-medium transition flex items-center justify-center gap-2"
                   >
                     <Phone className="h-4 w-4" />
                     Call Now
                   </a>
                   <a 
                     href={`mailto:${advocate.email}`} 
-                    className="flex-1 border-2 border-gray-200 text-gray-700 text-center px-4 py-2.5 rounded-xl text-sm font-semibold hover:border-indigo-200 hover:bg-indigo-50 transition flex items-center justify-center gap-2"
+                    className="flex-1 border border-gray-300 hover:border-gray-400 text-gray-700 text-center py-3 rounded-xl text-sm font-medium transition flex items-center justify-center gap-2"
                   >
                     <Mail className="h-4 w-4" />
                     Email
@@ -166,16 +165,16 @@ export default function AdvocateSection() {
         </div>
 
         {/* View All Button */}
-        <div className="text-center">
+        <div className="text-center mt-16">
           <Link
             href="/advocates"
-            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition-all shadow-md hover:shadow-lg"
+            className="inline-flex items-center gap-2 bg-gray-900 text-white px-10 py-4 rounded-2xl font-semibold hover:bg-black transition-all"
           >
             View All Advocates
             <ArrowRight className="h-4 w-4" />
           </Link>
           <p className="text-sm text-gray-500 mt-4">
-            All advocates are verified and have 10+ years of experience
+            All advocates are highly experienced and verified professionals
           </p>
         </div>
       </div>
