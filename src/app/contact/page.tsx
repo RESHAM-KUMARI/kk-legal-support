@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { Phone, Mail, MapPin, Clock, Send, MessageCircle, Facebook, Twitter, Linkedin } from 'lucide-react'
+import { Phone, Mail, MapPin, Clock, Send, MessageCircle } from 'lucide-react'
 import Link from 'next/link'
 
 export default function ContactPage() {
@@ -50,7 +50,7 @@ export default function ContactPage() {
                     <p className="text-gray-600">24/7 Emergency Support</p>
                   </div>
                 </div>
-                <Link href="tel:+911234567890" className="text-indigo-600 font-semibold text-lg">
+                <Link href="tel:+911234567890" className="text-indigo-600 font-semibold text-lg block">
                   +91 1234567890
                 </Link>
               </div>
@@ -65,7 +65,7 @@ export default function ContactPage() {
                     <p className="text-gray-600">We respond within 24 hours</p>
                   </div>
                 </div>
-                <Link href="mailto:support@kklegal.com" className="text-indigo-600 font-semibold">
+                <Link href="mailto:support@kklegal.com" className="text-indigo-600 font-semibold block">
                   support@kklegal.com
                 </Link>
               </div>
@@ -187,19 +187,11 @@ export default function ContactPage() {
 
               <div className="mt-6 pt-6 border-t border-gray-200">
                 <p className="text-center text-gray-600 mb-4">Or connect with us on social media</p>
-                <div className="flex justify-center gap-4">
-                  <a href="#" className="p-2 bg-indigo-100 rounded-full hover:bg-indigo-200 transition">
-                    <Facebook className="h-5 w-5 text-indigo-600" />
-                  </a>
-                  <a href="#" className="p-2 bg-indigo-100 rounded-full hover:bg-indigo-200 transition">
-                    <Twitter className="h-5 w-5 text-indigo-600" />
-                  </a>
-                  <a href="#" className="p-2 bg-indigo-100 rounded-full hover:bg-indigo-200 transition">
-                    <Linkedin className="h-5 w-5 text-indigo-600" />
-                  </a>
-                  <a href="#" className="p-2 bg-indigo-100 rounded-full hover:bg-indigo-200 transition">
-                    <MessageCircle className="h-5 w-5 text-indigo-600" />
-                  </a>
+                <div className="flex justify-center gap-6">
+                  <a href="#" className="text-indigo-600 hover:text-indigo-800 font-medium">Facebook</a>
+                  <a href="#" className="text-indigo-600 hover:text-indigo-800 font-medium">Twitter</a>
+                  <a href="#" className="text-indigo-600 hover:text-indigo-800 font-medium">LinkedIn</a>
+                  <a href="#" className="text-indigo-600 hover:text-indigo-800 font-medium">WhatsApp</a>
                 </div>
               </div>
             </div>
