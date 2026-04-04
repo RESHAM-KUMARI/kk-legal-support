@@ -15,16 +15,25 @@ export default function Navbar() {
   ]
 
   return (
-    <header className="bg-white shadow-md sticky top-0 z-50">
+   <header className="bg-white shadow-md sticky top-0 z-50">
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 z-50">
-            <Scale className="h-8 w-8 text-indigo-600" />
-            <span className="font-bold text-xl">
-              <span className="text-indigo-600">KK</span>
-              <span className="text-gray-800"> Legal Support</span>
-            </span>
+        <div className="flex justify-between items-center h-16 md:h-20">
+          {/* Logo - SVG directly in component */}
+          <Link href="/" className="flex items-center z-50 group">
+            <div className="w-10 h-10 md:w-12 md:h-12 transition-transform duration-300 group-hover:scale-105">
+              <svg viewBox="0 0 100 100" className="w-full h-full">
+                <circle cx="50" cy="50" r="48" fill="#4F46E5" opacity="0.1"/>
+                <rect x="25" y="40" width="50" height="4" rx="2" fill="#4F46E5"/>
+                <path d="M25 40 L20 30 L30 30 Z" fill="#4F46E5"/>
+                <line x1="25" y1="40" x2="25" y2="50" stroke="#4F46E5" strokeWidth="3"/>
+                <path d="M18 50 L32 50 L29 57 L21 57 Z" fill="#4F46E5" opacity="0.8"/>
+                <path d="M75 40 L80 30 L70 30 Z" fill="#7C3AED"/>
+                <line x1="75" y1="40" x2="75" y2="50" stroke="#7C3AED" strokeWidth="3"/>
+                <path d="M68 50 L82 50 L79 57 L71 57 Z" fill="#7C3AED" opacity="0.8"/>
+                <circle cx="50" cy="40" r="3" fill="#4F46E5"/>
+                <text x="50" y="82" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#4F46E5" fontFamily="Arial">KK</text>
+              </svg>
+            </div>
           </Link>
 
           {/* Desktop Menu */}
