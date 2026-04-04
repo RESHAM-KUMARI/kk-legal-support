@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 
    // ✅ YAHI PAR ADD KARNA HAI
   icons: {
-    icon: '/favicon.png',
-    shortcut: '/favicon.png',
+    icon: '/logo.png',
+    shortcut: '/logo.png',
     apple: '/apple-touch-icon.png',
   },
 }
