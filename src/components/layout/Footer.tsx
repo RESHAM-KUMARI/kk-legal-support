@@ -35,7 +35,7 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400">
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <span>+91 1234567890</span>
+                <span>+91 8409199953</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
