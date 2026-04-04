@@ -65,7 +65,7 @@ export default function Hero() {
           <div className="space-y-8">
             <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm shadow-sm px-4 py-2 rounded-full hover:shadow-md transition-all duration-300 group">
               <Shield className="h-4 w-4 text-indigo-500 group-hover:scale-110 transition-transform" />
-              <span className="text-sm font-medium text-gray-700">Trusted Legal Support Since 2015</span>
+              <span className="text-sm font-medium text-gray-700">Trusted Legal Support Since 2026</span>
             </div>
             
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
@@ -76,16 +76,14 @@ export default function Hero() {
             </h1>
             
             <p className="text-xl text-gray-600 leading-relaxed">
-              Professional legal support with <span className="font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">free consultation</span> and 
-              {' '}<span className="font-bold text-indigo-600 hover:text-indigo-700 transition-colors">50% discount</span> on all cases for both women and men.
+              Professional legal support with <span className="font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">Free  Highcourt and consultation</span> 
             </p>
-            
             <div className="flex flex-wrap gap-4">
               <Link
                 href="/contact"
                 className="group inline-flex items-center gap-2 bg-indigo-600 text-white px-8 py-3.5 rounded-xl hover:bg-indigo-700 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-indigo-200/50 active:scale-95"
               >
-                Free Consultation
+                Free  Highcourt and Consultation
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
