@@ -9,7 +9,17 @@ const inter = Inter({ subsets: ['latin'] })
 export const metadata: Metadata = {
   title: 'KK Legal Support - Free Legal Aid & 50% Discount',
   description: 'Professional legal support for women and men with 50% discount on all cases. Free consultation available.',
+
+
+   // ✅ YAHI PAR ADD KARNA HAI
+  icons: {
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/apple-touch-icon.png',
+  },
 }
+
+
 
 export default function RootLayout({
   children,
